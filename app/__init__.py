@@ -1,0 +1,1 @@
+"""GitOps observability demo API."""

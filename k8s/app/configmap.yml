@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: orders-api-config
+  namespace: gitops-observability
+data:
+  APP_NAME: orders-api
+  APP_ENV: production-like
+  LOG_LEVEL: INFO
+  SIMULATED_LATENCY_SECONDS: "1.25"
